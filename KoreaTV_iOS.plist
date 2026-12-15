@@ -264,13 +264,13 @@
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Good 기독교복음방송</string>
+		<string>GoodTV 기독교복음방송</string>
 		<key>logo</key>
 		<string>Good</string>
 		<key>link</key>
-		<string>http://www.goodtv.co.kr/live.asp</string>
+		<string>https://tv.goodtv.co.kr/live.asp</string>
 		<key>http</key>
-		<string>http://www.goodtv.co.kr/</string>
+		<string>https://www.goodtv.co.kr/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -278,9 +278,9 @@
 		<key>logo</key>
 		<string>Cchannel</string>
 		<key>link</key>
-		<string>http://www.cchannel.com/popup/onair</string>
+		<string>http://www.cchannel.com/onair</string>
 		<key>http</key>
-		<string>http://www.cchannel.com/</string>
+		<string>http://www.cchannel.com/onair?type=audio</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -288,9 +288,9 @@
 		<key>logo</key>
 		<string>Hope</string>
 		<key>link</key>
-		<string>http://hopechannel.kr/%EB%B0%A9%EC%86%A1-%EC%8B%9C%EC%B2%AD/%ED%98%B8%ED%94%84%EC%B1%84%EB%84%90-%EB%9D%BC%EC%9D%B4%EB%B8%8C/</string>
+		<string>https://hopechannel.kr/</string>
 		<key>http</key>
-		<string>http://hopechannel.kr</string>
+		<string>https://hopechannel.kr/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -298,9 +298,9 @@
 		<key>logo</key>
 		<string>CGN</string>
 		<key>link</key>
-		<string>http://www.cgntv.net/onair/home.cgn</string>
+		<string>https://www.fondant.kr/live/00090627-f455-766b-ae13-3fc972000001/play</string>
 		<key>http</key>
-		<string>http://www.cgntv.net/</string>
+		<string>https://www.cgnkorea.net/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -308,9 +308,9 @@
 		<key>logo</key>
 		<string>GCN1</string>
 		<key>link</key>
-		<string>http://www.gcntv.org/KO/Media/Viewer/Live24File.asp?live=KO_W01_24H</string>
+		<string>https://www.youtube.com/watch?v=3LLuaLICoko</string>
 		<key>http</key>
-		<string>http://www.gcntv.org</string>
+		<string>https://www.gcntv.org/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -318,9 +318,9 @@
 		<key>logo</key>
 		<string>GCN2</string>
 		<key>link</key>
-		<string>http://www.gcntv.org/KO/Media/Viewer/Live24File.asp?playtype=FLASH&amp;live=EN_F01_24H</string>
+		<string>https://www.gcntv.org/EN/Media/Viewer/FmsLive.asp?live=EN_F01</string>
 		<key>http</key>
-		<string>http://www.gcntv.org</string>
+		<string>https://www.gcntv.org/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -328,9 +328,9 @@
 		<key>logo</key>
 		<string>BTN</string>
 		<key>link</key>
-		<string>http://www.btn.co.kr/pro/btnlive_player01ch.asp</string>
+		<string>https://www.btn.co.kr/btn/onair/tvonair.html</string>
 		<key>http</key>
-		<string>http://www.btn.co.kr/</string>
+		<string>https://www.btn.co.kr/btn/onair/tvaudio.html</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -338,29 +338,9 @@
 		<key>logo</key>
 		<string>STB</string>
 		<key>link</key>
-		<string>http://www.stb.co.kr/app/live/</string>
+		<string>https://www.stb.co.kr/app/live</string>
 		<key>http</key>
-		<string>http://www.stb.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Bloomberg Asia</string>
-		<key>logo</key>
-		<string>bloomberg</string>
-		<key>link</key>
-		<string>http://www.bloomberg.com/live/asia</string>
-		<key>http</key>
-		<string>http://www.bloomberg.com/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Sky News</string>
-		<key>logo</key>
-		<string>Sky</string>
-		<key>link</key>
-		<string>https://news.sky.com/watch-live</string>
-		<key>http</key>
-		<string>https://www.youtube.com/user/skynews</string>
+		<string>https://www.stb.co.kr/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -371,6 +351,26 @@
 		<string>https://www.igbf.kr/gugak_web/Player/LivePlayer.jsp</string>
 		<key>http</key>
 		<string>https://www.igbf.kr</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Bloomberg Asia</string>
+		<key>logo</key>
+		<string>bloomberg</string>
+		<key>link</key>
+		<string>https://www.bloomberg.com/live/asia</string>
+		<key>http</key>
+		<string>https://www.bloomberg.com</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Sky News</string>
+		<key>logo</key>
+		<string>Sky</string>
+		<key>link</key>
+		<string>https://news.sky.com/watch-live</string>
+		<key>http</key>
+		<string>https://www.youtube.com/user/skynews</string>
 	</dict>
 </array>
 </plist>
