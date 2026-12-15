@@ -104,23 +104,13 @@
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>NBN 내외경제TV</string>
-		<key>logo</key>
-		<string>NBN</string>
-		<key>link</key>
-		<string>http://www.nbntv.co.kr/news/list.php?mcode=m41mass241</string>
-		<key>http</key>
-		<string>http://www.nbntv.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
 		<string>MTN 머니투데이방송</string>
 		<key>logo</key>
 		<string>MTN</string>
 		<key>link</key>
-		<string>https://www.youtube.com/user/mtn/videos?shelf_id=0&amp;live_view=501&amp;sort=dd&amp;view=2</string>
+		<string>https://www.mtn.co.kr/tv-live</string>
 		<key>http</key>
-		<string>http://www.mtn.co.kr/</string>
+		<string>https://www.mtn.co.kr/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -128,99 +118,39 @@
 		<key>logo</key>
 		<string>WOW</string>
 		<key>link</key>
-		<string>https://www.youtube.com/user/hkwowtv/videos?shelf_id=0&amp;live_view=501&amp;sort=dd&amp;view=2</string>
+		<string>https://www.wowtv.co.kr/LiveCenter/Live</string>
 		<key>http</key>
-		<string>http://www.wowtv.co.kr/</string>
+		<string>https://www.wowtv.co.kr/LiveCenter/Live/Index?liveID=1</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Yes 소상공인 방송</string>
-		<key>logo</key>
-		<string>Yes</string>
-		<key>link</key>
-		<string>http://yestv.or.kr/onAir1.php</string>
-		<key>http</key>
-		<string>http://yestv.or.kr/onAir.php</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>FTN 한국식품산업방송</string>
-		<key>logo</key>
-		<string>FTN</string>
-		<key>link</key>
-		<string>http://ftnvideo.com/2.php</string>
-		<key>http</key>
-		<string>http://ftnvideo.com</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>G1 강원민방</string>
-		<key>logo</key>
-		<string>G1</string>
-		<key>link</key>
-		<string>http://www.g1tv.co.kr/?type=onair</string>
-		<key>http</key>
-		<string>http://www.g1tv.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>UBC 울산방송</string>
-		<key>logo</key>
-		<string>UBC</string>
-		<key>link</key>
-		<string>http://web.ubc.co.kr/wp/onair_tv</string>
-		<key>http</key>
-		<string>http://web.ubc.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>OBS Gyeongin OBS경인TV</string>
+		<string>OBS경인TV</string>
 		<key>logo</key>
 		<string>OBS</string>
 		<key>link</key>
-		<string>http://www.obs.co.kr/obsvod/popVod_onair.php?onair=Y</string>
+		<string>https://www.obs.co.kr/onair/</string>
 		<key>http</key>
-		<string>http://www.obs.co.kr</string>
+		<string>https://www.obs.co.kr</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>OBS W 오비에스 더블유</string>
-		<key>logo</key>
-		<string>OBSW</string>
-		<key>link</key>
-		<string>http://www.obsw.co.kr/player.php?onair=Y</string>
-		<key>http</key>
-		<string>http://www.obsw.co.kr</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>KCTV Gwangju 광주방송</string>
+		<string>KCTV CH5</string>
 		<key>logo</key>
 		<string>KCTV</string>
 		<key>link</key>
-		<string>http://www.kctv.co.kr/real_vod2.php</string>
+		<string>http://www.kctv.co.kr:81/popup/popup_onair.php?chn=05</string>
 		<key>http</key>
-		<string>http://www.kctv.co.kr/</string>
+		<string>http://www.kctv.co.kr:81/popup/popup_onair.php</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>KCTV Jeju 7 광주방송</string>
+		<string>KCTV CH996</string>
 		<key>logo</key>
 		<string>7</string>
 		<key>link</key>
-		<string>https://www.kctvjeju.com/program/onair.kctv</string>
+		<string>http://www.kctv.co.kr:81/popup/popup_onair.php?chn=21</string>
 		<key>http</key>
-		<string>https://www.kctvjeju.com</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>KCTV Jeju 20 광주방송</string>
-		<key>logo</key>
-		<string>20</string>
-		<key>link</key>
-		<string>https://www.kctvjeju.com/kctvn/onair.kctv</string>
-		<key>http</key>
-		<string>https://www.kctvjeju.com</string>
+		<string>http://www.kctv.co.kr:81/popup/popup_onair.php</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -228,39 +158,9 @@
 		<key>logo</key>
 		<string>TBS</string>
 		<key>link</key>
+		<string>https://tbs.seoul.kr/player/live.do?channelCode=CH_B&amp;tab=tab_c</string>
+		<key>http</key>
 		<string>http://tbs.seoul.kr/player/live.do?channelCode=CH_B&amp;tab=tab_c</string>
-		<key>http</key>
-		<string>https://www.youtube.com/user/seoultbstv/videos?shelf_id=0&amp;live_view=501&amp;sort=dd&amp;view=2</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Mountain 마운틴TV</string>
-		<key>logo</key>
-		<string>Mountain</string>
-		<key>link</key>
-		<string>http://www.mountaintv.co.kr/onair/</string>
-		<key>http</key>
-		<string>http://www.mountaintv.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>AsiaN 아시아N</string>
-		<key>logo</key>
-		<string>AsiaN</string>
-		<key>link</key>
-		<string>http://www.asiantv.co.kr/live/</string>
-		<key>http</key>
-		<string>http://www.asiantv.co.kr/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>All The K-Pop 올 더 케이팝</string>
-		<key>logo</key>
-		<string>All</string>
-		<key>link</key>
-		<string>https://www.youtube.com/user/imbcevery1/videos?shelf_id=0&amp;live_view=501&amp;sort=dd&amp;view=2</string>
-		<key>http</key>
-		<string>http://www.mbcplus.com/allthe_kpop</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -268,9 +168,9 @@
 		<key>logo</key>
 		<string>EBS1</string>
 		<key>link</key>
-		<string>http://www.ebs.co.kr/onair?channelCodeString=tv</string>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=tv</string>
 		<key>http</key>
-		<string>http://www.ebs.co.kr</string>
+		<string>https://www.ebs.co.kr/tv/home</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -278,9 +178,9 @@
 		<key>logo</key>
 		<string>EBS2</string>
 		<key>link</key>
-		<string>http://www.ebs.co.kr/onair?channelCodeString=tv2</string>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=tv2</string>
 		<key>http</key>
-		<string>http://www.ebs.co.kr</string>
+		<string>https://www.ebs.co.kr/tv/home</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -288,9 +188,9 @@
 		<key>logo</key>
 		<string>PLUS1</string>
 		<key>link</key>
-		<string>http://www.ebs.co.kr/onair?channelCodeString=plus1</string>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=plus1</string>
 		<key>http</key>
-		<string>http://www.ebs.co.kr</string>
+		<string>https://www.ebs.co.kr/tv/home</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -298,9 +198,9 @@
 		<key>logo</key>
 		<string>PLUS2</string>
 		<key>link</key>
-		<string>http://www.ebs.co.kr/onair?channelCodeString=plus2</string>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=plus2</string>
 		<key>http</key>
-		<string>http://www.ebs.co.kr</string>
+		<string>https://www.ebs.co.kr/tv/home</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -308,9 +208,19 @@
 		<key>logo</key>
 		<string>EBSe</string>
 		<key>link</key>
-		<string>http://www.ebs.co.kr/onair?channelCodeString=ebse</string>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=ebse</string>
 		<key>http</key>
-		<string>http://www.ebs.co.kr</string>
+		<string>https://www.ebs.co.kr/tv/home</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>EBS Kids</string>
+		<key>logo</key>
+		<string>Kids</string>
+		<key>link</key>
+		<string>https://www.ebs.co.kr/onair?channelCodeString=ebsu</string>
+		<key>http</key>
+		<string>https://www.ebs.co.kr/tv/home</string>
 	</dict>
 	<dict>
 		<key>name</key>
