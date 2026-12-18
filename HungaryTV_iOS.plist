@@ -35,9 +35,9 @@
 			<key>logo</key>
 			<string>M1</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/m1-elo/</string>
+			<string>https://mediaklikk.hu/elo/mtv1live/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
+			<string>https://mediaklikk.hu/m1</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -45,9 +45,19 @@
 			<key>logo</key>
 			<string>M2</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/m2-elo</string>
+			<string>https://mediaklikk.hu/elo/mtv2live/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
+			<string>https://mediaklikk.hu/m2</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>M3</string>
+			<key>logo</key>
+			<string>M3</string>
+			<key>link</key>
+			<string>https://nemzetiarchivum.hu/m3</string>
+			<key>http</key>
+			<string>https://nemzetiarchivum.hu/m3</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -55,9 +65,19 @@
 			<key>logo</key>
 			<string>M4</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/m4-elo</string>
+			<string>https://mediaklikk.hu/elo/mtv4live/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
+			<string>https://mediaklikk.hu/m4</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>M4 Sport Plus</string>
+			<key>logo</key>
+			<string>M4plus</string>
+			<key>link</key>
+			<string>https://mediaklikk.hu/m4plusz</string>
+			<key>http</key>
+			<string>https://mediaklikk.hu/m4</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -65,9 +85,9 @@
 			<key>logo</key>
 			<string>M5</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/m5-elo</string>
+			<string>https://mediaklikk.hu/elo/mtv5live/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
+			<string>https://mediaklikk.hu/m5</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -75,9 +95,9 @@
 			<key>logo</key>
 			<string>Duna</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/duna-elo</string>
+			<string>https://mediaklikk.hu/elo/dunalive/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
+			<string>https://mediaklikk.hu/duna</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -85,19 +105,9 @@
 			<key>logo</key>
 			<string>World</string>
 			<key>link</key>
-			<string>http://www.mediaklikk.hu/duna-world-elo</string>
+			<string>https://mediaklikk.hu/elo/dunaworldlive/</string>
 			<key>http</key>
-			<string>http://www.mediaklikk.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>ATV</string>
-			<key>logo</key>
-			<string>ATV</string>
-			<key>link</key>
-			<string>http://www.atv.hu/elo-adas</string>
-			<key>http</key>
-			<string>http://www.atv.hu/</string>
+			<string>https://mediaklikk.hu/dunaworld</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -105,69 +115,9 @@
 			<key>logo</key>
 			<string>Budapest</string>
 			<key>link</key>
-			<string>http://www.bpetv.org/bp-europa-televizio-budapest-online-tv-adas</string>
+			<string>https://www.bpetv.org/bp-europa-televizio-budapest-online-tv-adas</string>
 			<key>http</key>
-			<string>http://www.bpetv.org/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Music Channel</string>
-			<key>logo</key>
-			<string>Music</string>
-			<key>link</key>
-			<string>http://1music.hu/</string>
-			<key>http</key>
-			<string>http://1music.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>H!T</string>
-			<key>logo</key>
-			<string>H!T</string>
-			<key>link</key>
-			<string>http://myhit.tv/</string>
-			<key>http</key>
-			<string>http://myhit.tv/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Fix</string>
-			<key>logo</key>
-			<string>Fix</string>
-			<key>link</key>
-			<string>http://fixhd.tv/live.php</string>
-			<key>http</key>
-			<string>http://www.fixhd.tv/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Kincsem</string>
-			<key>logo</key>
-			<string>Kincsem</string>
-			<key>link</key>
-			<string>http://kincsempark.com/elo-verseny-kozvetites/</string>
-			<key>http</key>
-			<string>http://kincsempark.com/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Országgyűlés</string>
-			<key>logo</key>
-			<string>Orsz</string>
-			<key>link</key>
-			<string>http://www.parlament.hu/plenaris-elokozvetites</string>
-			<key>http</key>
-			<string>http://www.parlament.hu/kozvetites-tab</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Light Channel</string>
-			<key>logo</key>
-			<string>Light</string>
-			<key>link</key>
-			<string>http://www.ltvhu.org/</string>
-			<key>http</key>
-			<string>http://www.ltvhu.org/</string>
+			<string>https://www.bpetv.org/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -181,23 +131,13 @@
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Kecskeméti</string>
+			<string>KTV Kecskeméti</string>
 			<key>logo</key>
 			<string>Kecskemeti</string>
 			<key>link</key>
-			<string>http://kecskemetitv.hu/</string>
+			<string>https://hiros.hu/kecskemeti-tv/</string>
 			<key>http</key>
-			<string>http://kecskemetitv.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Miskolc</string>
-			<key>logo</key>
-			<string>Miskolc</string>
-			<key>link</key>
-			<string>http://minap.hu/eloadas</string>
-			<key>http</key>
-			<string>http://minap.hu</string>
+			<string>https://hiros.hu/kecskemeti-tv/</string>
 		</dict>
 		<dict>
 			<key>name</key>
