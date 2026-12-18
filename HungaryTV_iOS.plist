@@ -145,19 +145,9 @@
 			<key>logo</key>
 			<string>Tisza</string>
 			<key>link</key>
-			<string>http://www.tiszatv.hu/</string>
+			<string>https://www.tiszatv.hu/elo-adas</string>
 			<key>http</key>
-			<string>http://www.tiszatv.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Putnok Városi</string>
-			<key>logo</key>
-			<string>Putnok</string>
-			<key>link</key>
-			<string>http://www.pvtv.hu/</string>
-			<key>http</key>
-			<string>http://www.pvtv.hu/</string>
+			<string>https://www.tiszatv.hu</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -165,79 +155,19 @@
 			<key>logo</key>
 			<string>Ozdi</string>
 			<key>link</key>
-			<string>http://79.172.194.189/hls/ozdtv/live.m3u8</string>
+			<string>http://www.ovtv.eu/</string>
 			<key>http</key>
 			<string>http://www.ovtv.eu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Zemplén</string>
-			<key>logo</key>
-			<string>Zemplen</string>
-			<key>link</key>
-			<string>http://www.zemplentv.hu/elo_adas/</string>
-			<key>http</key>
-			<string>http://www.zemplentv.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>City TV</string>
-			<key>logo</key>
-			<string>City</string>
-			<key>link</key>
-			<string>https://citytv.hu/ELO_ADAS</string>
-			<key>http</key>
-			<string>https://citytv.hu</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Hatoscsatorna</string>
-			<key>logo</key>
-			<string>Hatoscsatorna</string>
-			<key>link</key>
-			<string>http://www.hatoscsatorna.hu/livetv.php</string>
-			<key>http</key>
-			<string>http://www.hatoscsatorna.hu</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Promontor</string>
-			<key>logo</key>
-			<string>Promontor</string>
-			<key>link</key>
-			<string>http://www.promontortv.hu/</string>
-			<key>http</key>
-			<string>http://www.promontortv.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Rákosmente</string>
+			<string>RMTV - Rákosmente Televízió</string>
 			<key>logo</key>
 			<string>Rakosmente</string>
 			<key>link</key>
-			<string>http://www.rakosmentetv.hu/eloadas</string>
+			<string>https://rakosmentetv.hu/elo/</string>
 			<key>http</key>
-			<string>http://www.rakosmentetv.hu</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Szeged</string>
-			<key>logo</key>
-			<string>Szeged</string>
-			<key>link</key>
-			<string>http://vtvszeged.hu/</string>
-			<key>http</key>
-			<string>http://vtvszeged.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Telin</string>
-			<key>logo</key>
-			<string>Telin</string>
-			<key>link</key>
-			<string>http://www.telin.hu/</string>
-			<key>http</key>
-			<string>http://www.telin.hu/</string>
+			<string>https://rakosmentetv.hu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -245,9 +175,9 @@
 			<key>logo</key>
 			<string>Makoi</string>
 			<key>link</key>
-			<string>http://makomedia.mikrohalo.hu/test.html</string>
+			<string>http://makomedia.mikrohalo.hu/makotv.html</string>
 			<key>http</key>
-			<string>http://makotv.hu/</string>
+			<string>https://makotv.hu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -255,9 +185,9 @@
 			<key>logo</key>
 			<string>Fehervar</string>
 			<key>link</key>
-			<string>http://www.fehervartv.hu/elo_adas</string>
+			<string>https://www.fehervartv.hu/elo_adas</string>
 			<key>http</key>
-			<string>http://www.fehervartv.hu/</string>
+			<string>https://www.fehervartv.hu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -271,43 +201,13 @@
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Vásárhelyi</string>
-			<key>logo</key>
-			<string>Vasarhelyi</string>
-			<key>link</key>
-			<string>http://www.vasarhelyitv.hu/eloadas.php</string>
-			<key>http</key>
-			<string>http://www.vasarhelyitv.hu</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Győrplusz</string>
-			<key>logo</key>
-			<string>Gyorplusz</string>
-			<key>link</key>
-			<string>http://tv.gyorplusz.hu/adas</string>
-			<key>http</key>
-			<string>http://tv.gyorplusz.hu</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>O2</string>
-			<key>logo</key>
-			<string>O2</string>
-			<key>link</key>
-			<string>http://o2hir.hu/online.php</string>
-			<key>http</key>
-			<string>http://o2hir.hu/</string>
-		</dict>
-		<dict>
-			<key>name</key>
 			<string>Rábaközi</string>
 			<key>logo</key>
 			<string>Rabakozi</string>
 			<key>link</key>
-			<string>http://www.molnarkft.hu/rabakozi-tv</string>
+			<string>https://www.molnarkft.hu/rabakozi-tv</string>
 			<key>http</key>
-			<string>http://www.molnarkft.hu/</string>
+			<string>https://www.molnarkft.hu/#beled-webkamera</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -315,9 +215,9 @@
 			<key>logo</key>
 			<string>Alfold</string>
 			<key>link</key>
-			<string>http://www.alfoldtv.hu/</string>
+			<string>https://hajdupress.hu/alfoldtv</string>
 			<key>http</key>
-			<string>http://www.alfoldtv.hu/</string>
+			<string>https://hajdupress.hu/alfoldtv</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -325,9 +225,9 @@
 			<key>logo</key>
 			<string>DTV</string>
 			<key>link</key>
-			<string>http://www.dehir.hu/dtv/</string>
+			<string>https://dehir.hu/dtv/</string>
 			<key>http</key>
-			<string>http://televizio.dtv.hu/</string>
+			<string>https://dehir.hu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -335,9 +235,9 @@
 			<key>logo</key>
 			<string>GYTV</string>
 			<key>link</key>
-			<string>http://gyongyostv.hu/elo-adas/</string>
+			<string>https://gyongyostv.hu/elo-adas/</string>
 			<key>http</key>
-			<string>http://gyongyostv.hu/</string>
+			<string>https://gyongyostv.hu/</string>
 		</dict>
 		<dict>
 			<key>name</key>
