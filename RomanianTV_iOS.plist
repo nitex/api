@@ -81,6 +81,16 @@
 		</dict>
 		<dict>
 			<key>name</key>
+			<string>euronews</string>
+			<key>logo</key>
+			<string>Euronews</string>
+			<key>link</key>
+			<string>https://www.euronews.ro/live</string>
+			<key>http</key>
+			<string>https://www.euronews.com/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
 			<string>Nașul.TV</string>
 			<key>logo</key>
 			<string>Nasul</string>
@@ -221,73 +231,13 @@
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Antena 1 Constanța</string>
-			<key>logo</key>
-			<string>1</string>
-			<key>link</key>
-			<string>http://antena1constanta.ro/news/</string>
-			<key>http</key>
-			<string>http://antena1constanta.ro</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Columna</string>
+			<string>Columna TV</string>
 			<key>logo</key>
 			<string>Columna</string>
 			<key>link</key>
-			<string>http://www.columnatv.ro/live-1/</string>
+			<string>https://www.columnatv.ro/tv-live/</string>
 			<key>http</key>
-			<string>http://www.columnatv.ro/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Partener</string>
-			<key>logo</key>
-			<string>Partener</string>
-			<key>link</key>
-			<string>http://www.tvpartener.ro/live/</string>
-			<key>http</key>
-			<string>http://www.tvpartener.ro</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Sighet</string>
-			<key>logo</key>
-			<string>Sighet</string>
-			<key>link</key>
-			<string>http://www.tvsighet.ro/live/</string>
-			<key>http</key>
-			<string>http://www.tvsighet.ro</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Olt</string>
-			<key>logo</key>
-			<string>Olt</string>
-			<key>link</key>
-			<string>http://www.olttv.ro/olttv-live/</string>
-			<key>http</key>
-			<string>http://www.olttv.ro/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Nord Vest</string>
-			<key>logo</key>
-			<string>Nord</string>
-			<key>link</key>
-			<string>http://www.nordvest-tv.ro/</string>
-			<key>http</key>
-			<string>http://www.nordvest-tv.ro/</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Salajeanul</string>
-			<key>logo</key>
-			<string>Salajeanul</string>
-			<key>link</key>
-			<string>http://www.salajeanul.ro/tv-online</string>
-			<key>http</key>
-			<string>http://www.salajeanul.ro</string>
+			<string>https://www.columnatv.ro/live-tv/</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -295,19 +245,9 @@
 			<key>logo</key>
 			<string>Cony</string>
 			<key>link</key>
-			<string>http://www.b-o.ro/live-tvconysat-barlad.html</string>
+			<string>http://www.b-o.ro/barlad.php?mode=livecam1</string>
 			<key>http</key>
 			<string>http://www.b-o.ro</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Euronews</string>
-			<key>logo</key>
-			<string>Euronews</string>
-			<key>link</key>
-			<string>http://de.euronews.com/live</string>
-			<key>http</key>
-			<string>https://www.youtube.com/user/euronewsfr/videos?live_view=501&amp;flow=grid&amp;view=2</string>
 		</dict>
 		<dict>
 			<key>name</key>
@@ -318,6 +258,16 @@
 			<string>https://www.bloomberg.com/live/europe</string>
 			<key>http</key>
 			<string>https://www.bloomberg.com/live/us</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Sky News</string>
+			<key>logo</key>
+			<string>Sky</string>
+			<key>link</key>
+			<string>https://news.sky.com/watch-live</string>
+			<key>http</key>
+			<string>https://www.youtube.com/user/skynews</string>
 		</dict>
 	</array>
 </dict>
