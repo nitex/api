@@ -168,9 +168,9 @@
 		<key>logo</key>
 		<string>VOV</string>
 		<key>link</key>
-		<string>http://vovtv.vov.vn/</string>
+		<string>https://vov.gov.vn/nghe-va-xem-truc-tuyen</string>
 		<key>http</key>
-		<string>http://vovtv.vov.vn/</string>
+		<string>https://vov.gov.vn</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -178,9 +178,9 @@
 		<key>logo</key>
 		<string>VOV1</string>
 		<key>link</key>
-		<string>http://kr.tvnet.gov.vn/kenh-truyen-hinh/1014/vov1</string>
+		<string>https://vtvgo.vn/channel/vov-thoi-su-chinh-tri-tong-hop</string>
 		<key>http</key>
-		<string>http://kr.tvnet.gov.vn/</string>
+		<string>https://vov.gov.vn</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -188,19 +188,9 @@
 		<key>logo</key>
 		<string>VOV2</string>
 		<key>link</key>
-		<string>http://kr.tvnet.gov.vn/kenh-truyen-hinh/1015/vov2</string>
+		<string>https://vtvgo.vn/channel/vov-van-hoa-doi-song-khoa-giao</string>
 		<key>http</key>
-		<string>http://kr.tvnet.gov.vn/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>VOV3</string>
-		<key>logo</key>
-		<string>VOV3</string>
-		<key>link</key>
-		<string>http://kr.tvnet.gov.vn/kenh-truyen-hinh/1016/vov3</string>
-		<key>http</key>
-		<string>http://kr.tvnet.gov.vn/</string>
+		<string>https://vov.gov.vn</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -208,9 +198,9 @@
 		<key>logo</key>
 		<string>VOV5</string>
 		<key>link</key>
-		<string>http://kr.tvnet.gov.vn/kenh-truyen-hinh/1017/vov5</string>
+		<string>https://vtvgo.vn/channel/vov5-kenh-doi-ngoai</string>
 		<key>http</key>
-		<string>http://kr.tvnet.gov.vn/</string>
+		<string>https://vov.gov.vn</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -218,19 +208,9 @@
 		<key>logo</key>
 		<string>ANTV</string>
 		<key>link</key>
-		<string>http://www.antv.gov.vn/truyen-hinh-truc-tuyen.html</string>
+		<string>https://antv.gov.vn/truyen-hinh-truc-tuyen.html</string>
 		<key>http</key>
-		<string>http://www.antv.gov.vn</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Nhân Dân</string>
-		<key>logo</key>
-		<string>Dan</string>
-		<key>link</key>
-		<string>http://nhandantv.vn/</string>
-		<key>http</key>
-		<string>http://nhandantv.vn/</string>
+		<string>https://vtvgo.vn/channel/truyen-hinh-cong-an-nhan-dan</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -238,39 +218,9 @@
 		<key>logo</key>
 		<string>QPVN</string>
 		<key>link</key>
-		<string>http://qpvn.vn/tv.html</string>
+		<string>https://qpvn.vn/truyen-hinh-truc-tuyen</string>
 		<key>http</key>
-		<string>http://qpvn.vn</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>SCJ</string>
-		<key>logo</key>
-		<string>SCJ</string>
-		<key>link</key>
-		<string>http://www.scj.vn/vi/lich-phat-song.html</string>
-		<key>http</key>
-		<string>http://www.scj.vn/en/lich-phat-song.html</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>QVC</string>
-		<key>logo</key>
-		<string>QVC</string>
-		<key>link</key>
-		<string>http://qvc.jp/cont/live/Main?</string>
-		<key>http</key>
-		<string>https://www.youtube.com/user/QVCJapan/videos?view=2&amp;flow=grid</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Bloomberg Asia</string>
-		<key>logo</key>
-		<string>bloomberg</string>
-		<key>link</key>
-		<string>https://www.bloomberg.com/live/asia</string>
-		<key>http</key>
-		<string>https://www.bloomberg.com/live/asia_stream</string>
+		<string>https://vtvgo.vn/channel/truyen-hinh-quoc-phong-viet-nam</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -871,6 +821,26 @@
 		<string>http://thvl.vn/</string>
 		<key>http</key>
 		<string>http://thvl.vn/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Bloomberg Asia</string>
+		<key>logo</key>
+		<string>bloomberg</string>
+		<key>link</key>
+		<string>https://www.bloomberg.com/live/asia</string>
+		<key>http</key>
+		<string>https://www.bloomberg.com/live/asia_stream</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>QVC</string>
+		<key>logo</key>
+		<string>QVC</string>
+		<key>link</key>
+		<string>https://qvc.jp/content/shop-live-tv.html</string>
+		<key>http</key>
+		<string>https://qvc.jp/</string>
 	</dict>
 </array>
 </plist>
