@@ -4,53 +4,23 @@
 <array>
 	<dict>
 		<key>name</key>
-		<string>TVR International</string>
-		<key>logo</key>
-		<string>TVR1</string>
-		<key>link</key>
-		<string>http://www.tvrplus.ro/live-tvr-international</string>
-		<key>http</key>
-		<string>http://www.tvrplus.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>TVR Moldova</string>
-		<key>logo</key>
-		<string>TVR2</string>
-		<key>link</key>
-		<string>http://www.tvrplus.ro/live-tvr-moldova</string>
-		<key>http</key>
-		<string>http://www.tvrplus.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Realitatea TV</string>
+		<string>Realitatea Star</string>
 		<key>logo</key>
 		<string>Realitatea1</string>
 		<key>link</key>
-		<string>http://webtv.realitatea.net/live?international=1</string>
+		<string>https://realitateastar.net/live/</string>
 		<key>http</key>
-		<string>https://www.realitatea.net/</string>
+		<string>https://realitateastar.net/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Realitatea Internaţional</string>
+		<string>Realitatea Sportivă</string>
 		<key>logo</key>
 		<string>Realitatea2</string>
 		<key>link</key>
-		<string>http://webtv.realitatea.net/live</string>
+		<string>https://www.realitateasportiva.net/live</string>
 		<key>http</key>
-		<string>https://www.realitatea.net/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Antena3</string>
-		<key>logo</key>
-		<string>Antena</string>
-		<key>link</key>
-		<string>http://antenaplay.ro/live/antena-international</string>
-		<key>http</key>
-		<string>https://live.antena3.ro/</string>
+		<string>https://www.realitateasportiva.net</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -58,9 +28,9 @@
 		<key>logo</key>
 		<string>B1</string>
 		<key>link</key>
-		<string>http://www.b1.ro/live.php</string>
+		<string>https://www.b1tv.ro/live</string>
 		<key>http</key>
-		<string>http://www.b1.ro</string>
+		<string>https://www.b1tv.ro</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -68,9 +38,9 @@
 		<key>logo</key>
 		<string>Digi</string>
 		<key>link</key>
-		<string>http://www.digi24.ro/live/digi24</string>
+		<string>https://www.digi24.ro/live/digi24</string>
 		<key>http</key>
-		<string>http://www.digi24.ro</string>
+		<string>https://www.digi24.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -78,19 +48,29 @@
 		<key>logo</key>
 		<string>Romania</string>
 		<key>link</key>
-		<string>http://www.romaniatv.net/live</string>
+		<string>https://www.romaniatv.net/live</string>
 		<key>http</key>
-		<string>http://www.romaniatv.net</string>
+		<string>https://www.romaniatv.net</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Nașul</string>
+		<string>euronews</string>
+		<key>logo</key>
+		<string>Euronews</string>
+		<key>link</key>
+		<string>https://www.euronews.ro/live</string>
+		<key>http</key>
+		<string>https://www.euronews.com/live</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Nașul.TV</string>
 		<key>logo</key>
 		<string>Nasul</string>
 		<key>link</key>
-		<string>http://www.nasul.tv/live/</string>
+		<string>https://www.nasul.tv/live/</string>
 		<key>http</key>
-		<string>http://www.nasul.tv</string>
+		<string>https://www.nasul.tv/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -98,29 +78,29 @@
 		<key>logo</key>
 		<string>Stirile</string>
 		<key>link</key>
-		<string>http://stirileprotv.ro/protvnews/</string>
+		<string>https://stirileprotv.ro/protvnews/</string>
 		<key>http</key>
-		<string>http://stirileprotv.ro</string>
+		<string>https://stirileprotv.ro</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Speranta</string>
+		<string>Speranta TV</string>
 		<key>logo</key>
 		<string>Speranta</string>
 		<key>link</key>
-		<string>http://www.sperantatv.ro/urmareste-live/</string>
+		<string>https://www.sperantatv.ro/urmareste-live/</string>
 		<key>http</key>
-		<string>http://www.sperantatv.ro/</string>
+		<string>https://www.sperantatv.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Privesc</string>
+		<string>Privesc.Eu TV</string>
 		<key>logo</key>
 		<string>Privesc</string>
 		<key>link</key>
-		<string>https://www.privesc.eu/</string>
+		<string>https://privesc.tv/</string>
 		<key>http</key>
-		<string>https://www.privesc.eu/</string>
+		<string>https://privesc.tv/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -128,19 +108,59 @@
 		<key>logo</key>
 		<string>EbS</string>
 		<key>link</key>
-		<string>http://ec.europa.eu/avservices/ebs/live.cfm?page=1</string>
+		<string>https://audiovisual.ec.europa.eu/en</string>
 		<key>http</key>
-		<string>http://ec.europa.eu/avservices/ebs/schedule.cfm</string>
+		<string>https://audiovisual.ec.europa.eu/en/ebs/grid</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Agro</string>
+		<string>Digi Sport 1</string>
+		<key>logo</key>
+		<string>Digi1</string>
+		<key>link</key>
+		<string>https://www.digisport.ro/live/digisport-1</string>
+		<key>http</key>
+		<string>https://www.digisport.ro/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Digi Sport 2</string>
+		<key>logo</key>
+		<string>Digi2</string>
+		<key>link</key>
+		<string>https://www.digisport.ro/live/digisport-2</string>
+		<key>http</key>
+		<string>https://www.digisport.ro/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Digi Sport 3</string>
+		<key>logo</key>
+		<string>Digi3</string>
+		<key>link</key>
+		<string>https://www.digisport.ro/live/digisport-3</string>
+		<key>http</key>
+		<string>https://www.digisport.ro/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Digi Sport 4</string>
+		<key>logo</key>
+		<string>Digi4</string>
+		<key>link</key>
+		<string>https://www.digisport.ro/live/digisport-4</string>
+		<key>http</key>
+		<string>https://www.digisport.ro/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>AGRO TV</string>
 		<key>logo</key>
 		<string>Agro</string>
 		<key>link</key>
-		<string>http://live.agro-tv.ro/</string>
+		<string>https://agro-tv.ro/tv-live/</string>
 		<key>http</key>
-		<string>http://www.somestv.ro/live/</string>
+		<string>https://agro-tv.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -148,279 +168,99 @@
 		<key>logo</key>
 		<string>Music</string>
 		<key>link</key>
-		<string>http://1music.ro/live/</string>
+		<string>https://www.music-channel.ro/live</string>
 		<key>http</key>
-		<string>http://1music.ro</string>
+		<string>https://www.music-channel.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Kiss</string>
+		<string>Kiss TV</string>
 		<key>logo</key>
 		<string>Kiss</string>
 		<key>link</key>
-		<string>http://www.kissfm.ro/kisstv</string>
+		<string>https://www.kissfm.ro/kisstv</string>
 		<key>http</key>
-		<string>http://www.kissfm.ro</string>
+		<string>https://www.kissfm.ro</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>UTV</string>
-		<key>logo</key>
-		<string>UTV</string>
-		<key>link</key>
-		<string>http://www.utv.ro/live/</string>
-		<key>http</key>
-		<string>http://www.utv.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>H!T</string>
-		<key>logo</key>
-		<string>HIT</string>
-		<key>link</key>
-		<string>http://myhit.tv/</string>
-		<key>http</key>
-		<string>http://myhit.tv/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Inedit</string>
-		<key>logo</key>
-		<string>Inedit</string>
-		<key>link</key>
-		<string>http://www.inedittv.ro/live</string>
-		<key>http</key>
-		<string>http://www.inedittv.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Atomyx</string>
-		<key>logo</key>
-		<string>Atomyx</string>
-		<key>link</key>
-		<string>http://atomyxtv.webs.com/live.htm</string>
-		<key>http</key>
-		<string>http://atomyxtv.webs.com/livehd.htm</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>InfoPescar</string>
-		<key>logo</key>
-		<string>InfoPescar</string>
-		<key>link</key>
-		<string>https://www.youtube.com/user/InfoPescar/videos?live_view=501&amp;flow=grid&amp;view=2</string>
-		<key>http</key>
-		<string>http://www.infopescar.tv/live/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Credo</string>
+		<string>Credo TV</string>
 		<key>logo</key>
 		<string>Credo</string>
 		<key>link</key>
-		<string>http://www.credo.tv/index.php/live</string>
+		<string>https://www.credo.tv/live/</string>
 		<key>http</key>
-		<string>http://www.credo.tv</string>
+		<string>https://www.credo.tv</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Alfa Omega</string>
+		<string>Alfa Omega TV</string>
 		<key>logo</key>
 		<string>Alfa</string>
 		<key>link</key>
-		<string>http://alfaomega.tv/canal-tv/alfa-omega-tv</string>
+		<string>https://alfaomega.tv/canal</string>
 		<key>http</key>
-		<string>http://alfaomega.tv</string>
+		<string>https://alfaomega.tv/canal-aotvi</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Baricada</string>
-		<key>logo</key>
-		<string>Baricada</string>
-		<key>link</key>
-		<string>http://www.baricada.ro/</string>
-		<key>http</key>
-		<string>http://www.baricada.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Absolut</string>
-		<key>logo</key>
-		<string>Absolut</string>
-		<key>link</key>
-		<string>https://www.absoluttv.ro/absolut-live/</string>
-		<key>http</key>
-		<string>https://www.absoluttv.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Arges</string>
+		<string>Argeș TV</string>
 		<key>logo</key>
 		<string>Arges</string>
 		<key>link</key>
-		<string>http://www.argestv.ro/index.php?option=com_content&amp;view=article&amp;id=4&amp;Itemid=6</string>
+		<string>https://argestv.ro/arges-tv-live/</string>
 		<key>http</key>
-		<string>http://www.argestv.ro</string>
+		<string>https://argestv.ro</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Curier</string>
-		<key>logo</key>
-		<string>Curier</string>
-		<key>link</key>
-		<string>http://www.curiertv.ro/tv-online.html</string>
-		<key>http</key>
-		<string>http://www.curiertv.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Bistrița</string>
-		<key>logo</key>
-		<string>Bistrita</string>
-		<key>link</key>
-		<string>http://www.tvbistrita.ro/</string>
-		<key>http</key>
-		<string>http://www.tvbistrita.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>AS-TV</string>
+		<string>AS TV</string>
 		<key>logo</key>
 		<string>AS</string>
 		<key>link</key>
-		<string>http://www.as-tv.ro/</string>
+		<string>https://astv.ro/live/</string>
 		<key>http</key>
-		<string>http://www.as-tv.ro/</string>
+		<string>https://astv.ro</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Sângeorz</string>
+		<string>Sângeorz TV</string>
 		<key>logo</key>
 		<string>Sangeorz</string>
 		<key>link</key>
-		<string>http://sangeorztv.ro/live</string>
+		<string>https://live.sangeorztv.ro:8443/live/?_gl=1*mthg9w*_ga*NDQ4NTU5NTg3LjE3OTc5NjA4ODY.*_ga_Z3B6CPL7RG*czE3OTc5NjA4ODUkbzEkZzEkdDE3OTc5NjA5MDQkajQxJGwwJGgw</string>
 		<key>http</key>
-		<string>http://sangeorztv.ro</string>
+		<string>https://sangeorztv.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Tele&apos;M Botosani</string>
-		<key>logo</key>
-		<string>TeleM</string>
-		<key>link</key>
-		<string>http://stiri.telem.ro/pagini/live.html</string>
-		<key>http</key>
-		<string>http://www.xdev.ro/customers/telembotosani/player.html</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Nova</string>
+		<string>Nova TV</string>
 		<key>logo</key>
 		<string>Nova</string>
 		<key>link</key>
-		<string>http://www.novapress.ro/live/?l=h</string>
+		<string>https://www.novapress.ro/live/?l=h</string>
 		<key>http</key>
-		<string>http://www.novapress.ro/</string>
+		<string>https://www.novapress.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>6</string>
-		<key>logo</key>
-		<string>6</string>
-		<key>link</key>
-		<string>http://6tv.chrominance.ro/6tv/</string>
-		<key>http</key>
-		<string>http://www.6tv.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Banat</string>
+		<string>Banat TV</string>
 		<key>logo</key>
 		<string>Banat</string>
 		<key>link</key>
-		<string>http://www.btv.ro/live-tv/</string>
+		<string>https://www.btv.ro/live-tv/</string>
 		<key>http</key>
-		<string>http://www.btv.ro</string>
+		<string>https://www.btv.ro/</string>
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>NTV</string>
-		<key>logo</key>
-		<string>NTV</string>
-		<key>link</key>
-		<string>http://www.ntvonline.ro/articol/ntv-live</string>
-		<key>http</key>
-		<string>http://www.ntvonline.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Antena 1 Constanța</string>
-		<key>logo</key>
-		<string>1</string>
-		<key>link</key>
-		<string>http://antena1constanta.ro/news/</string>
-		<key>http</key>
-		<string>http://antena1constanta.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Columna</string>
+		<string>Columna TV</string>
 		<key>logo</key>
 		<string>Columna</string>
 		<key>link</key>
-		<string>http://www.columnatv.ro/live-1/</string>
+		<string>https://www.columnatv.ro/tv-live/</string>
 		<key>http</key>
-		<string>http://www.columnatv.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Partener</string>
-		<key>logo</key>
-		<string>Partener</string>
-		<key>link</key>
-		<string>http://www.tvpartener.ro/live/</string>
-		<key>http</key>
-		<string>http://www.tvpartener.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Sighet</string>
-		<key>logo</key>
-		<string>Sighet</string>
-		<key>link</key>
-		<string>http://www.tvsighet.ro/live/</string>
-		<key>http</key>
-		<string>http://www.tvsighet.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Olt</string>
-		<key>logo</key>
-		<string>Olt</string>
-		<key>link</key>
-		<string>http://www.olttv.ro/olttv-live/</string>
-		<key>http</key>
-		<string>http://www.olttv.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Nord Vest</string>
-		<key>logo</key>
-		<string>Nord</string>
-		<key>link</key>
-		<string>http://www.nordvest-tv.ro/</string>
-		<key>http</key>
-		<string>http://www.nordvest-tv.ro/</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Salajeanul</string>
-		<key>logo</key>
-		<string>Salajeanul</string>
-		<key>link</key>
-		<string>http://www.salajeanul.ro/tv-online</string>
-		<key>http</key>
-		<string>http://www.salajeanul.ro</string>
+		<string>https://www.columnatv.ro/live-tv/</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -428,19 +268,9 @@
 		<key>logo</key>
 		<string>Cony</string>
 		<key>link</key>
-		<string>http://www.b-o.ro/live-tvconysat-barlad.html</string>
+		<string>http://www.b-o.ro/barlad.php?mode=livecam1</string>
 		<key>http</key>
 		<string>http://www.b-o.ro</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Euronews</string>
-		<key>logo</key>
-		<string>Euronews</string>
-		<key>link</key>
-		<string>http://de.euronews.com/live</string>
-		<key>http</key>
-		<string>https://www.youtube.com/user/euronewsfr/videos?live_view=501&amp;flow=grid&amp;view=2</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -451,16 +281,6 @@
 		<string>https://news.sky.com/watch-live</string>
 		<key>http</key>
 		<string>https://www.youtube.com/user/skynews</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Bloomberg TV Europe</string>
-		<key>logo</key>
-		<string>bloomberg</string>
-		<key>link</key>
-		<string>https://www.bloomberg.com/live/europe</string>
-		<key>http</key>
-		<string>https://www.bloomberg.com/live/us</string>
 	</dict>
 </array>
 </plist>

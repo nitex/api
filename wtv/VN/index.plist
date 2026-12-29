@@ -66,21 +66,11 @@
 		<key>name</key>
 		<string>VTV5 TÂY NGUYÊN</string>
 		<key>logo</key>
-		<string>VTV5NGUYEN</string>
+		<string>Nang</string>
 		<key>link</key>
 		<string>https://vtvgo.vn/channel/vtv5-tay-nguyen</string>
 		<key>http</key>
 		<string>https://vtvgo.vn/channel/vtv5-tay-nguyen</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>VIETNAM TODAY</string>
-		<key>logo</key>
-		<string>TODAY</string>
-		<key>link</key>
-		<string>https://vtvgo.vn/channel/vietnam-today</string>
-		<key>http</key>
-		<string>https://vtvgo.vn/channel/vietnam-today</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -134,13 +124,13 @@
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>HTV9</string>
+		<string>VIETNAM TODAY</string>
 		<key>logo</key>
-		<string>HTV9</string>
+		<string>TODAY</string>
 		<key>link</key>
-		<string>https://vtvgo.vn/channel/truyen-hinh-htv9</string>
+		<string>https://vtvgo.vn/channel/vietnam-today</string>
 		<key>http</key>
-		<string>https://vtvgo.vn/channel/truyen-hinh-htv9</string>
+		<string>https://vtvgo.vn/channel/vietnam-today</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -474,6 +464,16 @@
 	</dict>
 	<dict>
 		<key>name</key>
+		<string>HTV9</string>
+		<key>logo</key>
+		<string>HTV9</string>
+		<key>link</key>
+		<string>https://vtvgo.vn/channel/truyen-hinh-htv9</string>
+		<key>http</key>
+		<string>https://vtvgo.vn/channel/truyen-hinh-htv9</string>
+	</dict>
+	<dict>
+		<key>name</key>
 		<string>Bình Phước 1</string>
 		<key>logo</key>
 		<string>Binh1</string>
@@ -534,46 +534,6 @@
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Cần Thơ 1</string>
-		<key>logo</key>
-		<string>THTPC</string>
-		<key>link</key>
-		<string>https://canthotv.vn/can-tho-1/</string>
-		<key>http</key>
-		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Cần Thơ 2</string>
-		<key>logo</key>
-		<string>THTP</string>
-		<key>link</key>
-		<string>https://canthotv.vn/can-tho-1/</string>
-		<key>http</key>
-		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Cần Thơ 3</string>
-		<key>logo</key>
-		<string>THT</string>
-		<key>link</key>
-		<string>https://canthotv.vn/can-tho-3/</string>
-		<key>http</key>
-		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
-	</dict>
-	<dict>
-		<key>name</key>
-		<string>Tây Ninh TV</string>
-		<key>logo</key>
-		<string>TayNinh</string>
-		<key>link</key>
-		<string>https://baotayninh.vn/truyen-hinh</string>
-		<key>http</key>
-		<string>https://baotayninh.vn</string>
-	</dict>
-	<dict>
-		<key>name</key>
 		<string>Sóc Trăng TV</string>
 		<key>logo</key>
 		<string>Soc</string>
@@ -614,13 +574,43 @@
 	</dict>
 	<dict>
 		<key>name</key>
-		<string>Bloomberg Asia</string>
+		<string>Cần Thơ 1</string>
 		<key>logo</key>
-		<string>bloomberg</string>
+		<string>THTPC</string>
 		<key>link</key>
-		<string>https://www.bloomberg.com/live/asia</string>
+		<string>https://canthotv.vn/can-tho-1/</string>
 		<key>http</key>
-		<string>https://www.bloomberg.com/live/asia_stream</string>
+		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Cần Thơ 2</string>
+		<key>logo</key>
+		<string>THTP</string>
+		<key>link</key>
+		<string>https://canthotv.vn/can-tho-1/</string>
+		<key>http</key>
+		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Cần Thơ 3</string>
+		<key>logo</key>
+		<string>THT</string>
+		<key>link</key>
+		<string>https://canthotv.vn/can-tho-3/</string>
+		<key>http</key>
+		<string>https://vtvgo.vn/channel/truyen-hinh-can-tho-1</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Tây Ninh TV</string>
+		<key>logo</key>
+		<string>TayNinh</string>
+		<key>link</key>
+		<string>https://baotayninh.vn/truyen-hinh</string>
+		<key>http</key>
+		<string>https://baotayninh.vn</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -631,6 +621,16 @@
 		<string>https://qvc.jp/content/shop-live-tv.html</string>
 		<key>http</key>
 		<string>https://qvc.jp/</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Bloomberg Asia</string>
+		<key>logo</key>
+		<string>bloomberg</string>
+		<key>link</key>
+		<string>https://www.bloomberg.com/live/asia</string>
+		<key>http</key>
+		<string>https://www.bloomberg.com/live/asia_stream</string>
 	</dict>
 </array>
 </plist>
