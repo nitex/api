@@ -31,103 +31,163 @@
 	<array>
 		<dict>
 			<key>name</key>
-			<string>MASTV - 澳亞衛視</string>
-			<key>logo</key>
-			<string>MASTV</string>
-			<key>link</key>
-			<string>http://www.imastv.com/live/</string>
-			<key>http</key>
-			<string>http://www.imastv.com</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>Lotus 澳門蓮花衛視</string>
+			<string>Lotus TV (LTV / 澳門蓮花衛視)</string>
 			<key>logo</key>
 			<string>Lotus</string>
 			<key>link</key>
-			<string>http://www.lotustv.cc/</string>
+			<string>https://www.lotustv.mo/</string>
 			<key>http</key>
-			<string>http://www.lotustv.cc/</string>
+			<string>https://www.lotustv.mo/</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>TDM Informação 澳門資訊台</string>
-			<key>logo</key>
-			<string>TDM</string>
-			<key>link</key>
-			<string>http://www.tdm.com.mo/c_broadcast/index_radioLive_2channel.php?channel=info</string>
-			<key>http</key>
-			<string>http://www.tdm.com.mo/c_broadcast</string>
-		</dict>
-		<dict>
-			<key>name</key>
-			<string>TDM Ou Mun 澳視澳門台</string>
+			<string>TDM Ou Mun (澳視澳門台 91台)</string>
 			<key>logo</key>
 			<string>Mun</string>
 			<key>link</key>
-			<string>http://www.tdm.com.mo/c_broadcast/</string>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=1&amp;type=tv</string>
 			<key>http</key>
-			<string>http://www.tdm.com.mo/c_broadcast/index_radioLive_2channel.php?channel=hdctvp</string>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>TDM HD 澳視高清台</string>
+			<string>Canal Macau (澳视葡文台 92台)</string>
 			<key>logo</key>
-			<string>HD</string>
+			<string>Canal</string>
 			<key>link</key>
-			<string>http://www.tdm.com.mo/c_broadcast/index_radioLive_2channel.php?channel=hdctvp</string>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=2&amp;type=tv</string>
 			<key>http</key>
-			<string>http://www.tdm.com.mo/</string>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>TDM Desporto - 澳視體育台</string>
+			<string>TDM Informação (澳門資訊台 94台)</string>
+			<key>logo</key>
+			<string>TDM</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=5&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>TDM Desporto (澳視體育台 93台)</string>
 			<key>logo</key>
 			<string>Desporto</string>
 			<key>link</key>
-			<string>http://www.tdm.com.mo/c_broadcast/index_radioLive_2channel.php?channel=sports</string>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=6&amp;type=tv</string>
 			<key>http</key>
-			<string>http://www.tdm.com.mo</string>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Bloomberg Asia</string>
+			<string>TDM Entertainment (澳門綜藝台 95台)</string>
 			<key>logo</key>
-			<string>bloomberg</string>
+			<string>Entertainment</string>
 			<key>link</key>
-			<string>https://www.bloomberg.com/live/asia</string>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=7&amp;type=tv</string>
 			<key>http</key>
-			<string>https://www.bloomberg.com/live/asia_stream</string>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>CCTV English</string>
+			<string>Ou Mun-Macau Satéllite (澳門-Macau 衛星頻道 96台)</string>
 			<key>logo</key>
-			<string>cctve</string>
+			<string>Satellite</string>
 			<key>link</key>
-			<string>http://english.cctv.com/live/p2p/index.shtml</string>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=8&amp;type=tv</string>
 			<key>http</key>
-			<string>http://tv.cctv.com/</string>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>CCTV 1</string>
+			<string>CCTV 綜合頻道 71台</string>
+			<key>logo</key>
+			<string>CCTV</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=52&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>CGTN 73台</string>
+			<key>logo</key>
+			<string>CGTN73</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=49&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>CGTN 紀錄頻道 74台</string>
+			<key>logo</key>
+			<string>CGTN74</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=46&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>立法會直播</string>
+			<key>logo</key>
+			<string>CGTN</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=9&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Directo das Reuniões da Assembleia de Macau</string>
+			<key>logo</key>
+			<string>Assembleia</string>
+			<key>link</key>
+			<string>https://www.tdm.com.mo/zh-hant/live?Channel=11&amp;type=tv</string>
+			<key>http</key>
+			<string>https://www.tdm.com.mo/zh-hant/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>CCTV-1 综合</string>
 			<key>logo</key>
 			<string>cctv1</string>
 			<key>link</key>
-			<string>http://tv.cctv.com/live/cctv1/</string>
+			<string>https://tv.cctv.com/live/cctv1/</string>
 			<key>http</key>
-			<string>http://tv.cctv.com/</string>
+			<string>https://tv.cctv.com/live</string>
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>CNC 中文版</string>
+			<string>CCTV-2 财经</string>
 			<key>logo</key>
-			<string>CNC1</string>
+			<string>cctve</string>
 			<key>link</key>
-			<string>http://live.cncnews.cn/?t=0</string>
+			<string>https://tv.cctv.com/live/cctv2/</string>
 			<key>http</key>
-			<string>http://www.cncnews.cn/clive.jhtml</string>
+			<string>https://tv.cctv.com/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>CCTV-3 综艺</string>
+			<key>logo</key>
+			<string>cctv3</string>
+			<key>link</key>
+			<string>https://tv.cctv.com/live/cctv3/</string>
+			<key>http</key>
+			<string>https://tv.cctv.com/live</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>CCTV-4 中文国际</string>
+			<key>logo</key>
+			<string>cctv4</string>
+			<key>link</key>
+			<string>https://tv.cctv.com/live/cctv4/</string>
+			<key>http</key>
+			<string>https://tv.cctv.com/live</string>
 		</dict>
 	</array>
 </dict>
